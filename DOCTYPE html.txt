@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Awak 🌼</title>
+
+  <style>
+    body {
+      background-color: #fbeff5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #444;
+    }
+
+    p {
+      color: #666;
+      font-size: 18px;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ffb6c1;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #msg {
+      margin-top: 40px;
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hey awak 🌷</h1>
+
+  <p>
+    Website ni cuma nak buat awak rasa sedikit tenang.  
+    Tak perlu buat apa-apa, baca je perlahan-lahan.
+  </p>
+
+  <button onclick="paparMesej()">Tekan sini 🤍</button>
+
+  <div id="msg"></div>
+
+  <script>
+    const mesej = [
+      "Awak tak keseorangan.",
+      "Tak apa kalau hari ni awak penat.",
+      "Awak cukup, walaupun awak rasa tak.",
+      "Ambil nafas perlahan-lahan ya 🌱",
+      "Tak perlu kuat hari ni. Rehat pun okay."
+    ];
+
+    function paparMesej() {
+      const rawak = Math.floor(Math.random() * mesej.length);
+      document.getElementById("msg").innerText = mesej[rawak];
+    }
+  </script>
+
+</body>
+</html>
